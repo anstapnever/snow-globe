@@ -6,7 +6,7 @@
 
 <p align="center">
   A 30-second animated film about a tiny creature who wants to touch real snow.<br>
-  Every shot, every move and every sound is made with code. No video model, no image model.
+  Every shot, every move and every sound is made with code, without video or image models.
 </p>
 
 <p align="center">
